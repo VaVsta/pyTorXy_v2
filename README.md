@@ -1,56 +1,56 @@
 # pyTorXy v2
 
-Fork of [pyTorXy](https://github.com/stv0gruber/pyTorXy) — Modern Tor Proxy Manager built with PyQt6.
+Форк [pyTorXy](https://github.com/kfx0/pyTorXy) — GUI-менеджер прокси для Tor на PyQt6.
 
-## Features
+## Возможности
 
-- Start/Stop Tor with one click
-- All proxy types: SOCKS4, SOCKS5, HTTP, HTTPS
-- HTTP/HTTPS via built-in Privoxy integration
-- Bridge support: obfs4, snowflake, webtunnel, meek-azure
-- Dark/Light themes (Catppuccin Mocha)
-- Real-time Tor log output
-- Exit node country selection
-- Minimize to tray
-- System tray with quick access
+- Запуск/остановка Tor в один клик
+- Все типы прокси: SOCKS4, SOCKS5, HTTP, HTTPS
+- HTTP/HTTPS через встроенный Privoxy
+- Поддержка мостов: obfs4, snowflake, webtunnel, meek-azure
+- Темы: тёмная/светлая (Catppuccin Mocha)
+- Лог Tor в реальном времени
+- Выбор страны выходного узла
+- Сворачивание в трей
+- Быстрый доступ через иконку в трее
 
-## Requirements
+## Зависимости
 
 - Python 3.10+
 - PyQt6
 - Tor (`sudo pacman -S tor`)
-- Privoxy (for HTTP/HTTPS proxy, `sudo pacman -S privoxy`)
-- obfs4proxy (for obfs4 bridges)
-- snowflake-client (for snowflake bridges)
+- Privoxy (для HTTP/HTTPS прокси, `sudo pacman -S privoxy`)
+- obfs4proxy (для obfs4 мостов)
+- snowflake-client (для snowflake мостов)
 
-## Installation
+## Установка
 
-### Arch Linux (AUR)
+### Arch Linux
 
 ```bash
 sudo pacman -U pytorxy-2.0.0-1-any.pkg.tar.zst
 ```
 
-### Manual
+### Вручную
 
 ```bash
 python3 -m pip install PyQt6
 python3 pytorxy.py
 ```
 
-## Configuration
+## Конфигурация
 
-Configuration is stored in `~/.config/pytorxy/`:
-- `torrc` - Tor configuration
-- `bridges.json` - Saved bridges
+Конфигурация хранится в `~/.config/pytorxy/`:
+- `torrc` — конфигурация Tor
+- `bridges.json` — сохранённые мосты
 
-## Credits
+## Благодарности
 
-- Original project: [stv0gruber/pyTorXy](https://github.com/stv0gruber/pyTorXy)
-- Fork author: [VaVsta](https://t.me/vavsta)
+- Оригинальный проект: [kfx0/pyTorXy](https://github.com/kfx0/pyTorXy)
+- Автор форка: [VaVsta](https://t.me/vavsta)
 
-## License
+## Лицензия
 
-MIT - see [LICENSE](LICENSE) for details.
+MIT — см. [LICENSE](LICENSE).
 
-Based on [pyTorXy](https://github.com/stv0gruber/pyTorXy) by stv0gruber.
+На основе [pyTorXy](https://github.com/kfx0/pyTorXy) от kfx0.
