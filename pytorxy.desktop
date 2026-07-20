@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=pyTorXy v2
+Comment=Modern Tor Proxy Manager
+Exec=python3 /home/vavsta/pyTorXy_v2/pytorxy.py
+Icon=utilities-terminal
+Terminal=false
+Type=Application
+Categories=Network;Security;
+Keywords=tor;proxy;privacy;

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#7B68EE"/>
+      <stop offset="100%" stop-color="#4A3ABA"/>
+    </radialGradient>
+    <radialGradient id="onion" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#C8E6C9"/>
+      <stop offset="60%" stop-color="#81C784"/>
+      <stop offset="100%" stop-color="#388E3C"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="url(#bg)" stroke="#3A2A8A" stroke-width="2"/>
+  <ellipse cx="64" cy="62" rx="28" ry="32" fill="url(#onion)" stroke="#2E7D32" stroke-width="2"/>
+  <path d="M64 30 Q56 48 64 62 Q72 48 64 30" fill="#A5D6A7" stroke="none"/>
+  <line x1="64" y1="30" x2="64" y2="18" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="64" cy="16" r="3" fill="#66BB6A"/>
+  <path d="M50 50 Q46 64 50 78" stroke="#2E7D32" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M78 50 Q82 64 78 78" stroke="#2E7D32" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M56 54 Q54 64 56 74" stroke="#2E7D32" stroke-width="1" fill="none" opacity="0.3"/>
+  <path d="M72 54 Q74 64 72 74" stroke="#2E7D32" stroke-width="1" fill="none" opacity="0.3"/>
+  <text x="64" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#CDD6F4">pyTorXy</text>
+</svg>
